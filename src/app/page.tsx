@@ -1,5 +1,6 @@
 import Home from "@/components/Home";
 import About from "@/components/About";
+import Projects from "@/components/Projects";
 
 const Page = () => {
   return (
@@ -7,6 +8,8 @@ const Page = () => {
       <Home />
 
       <About />
+
+      <Projects />
     </>
   );
 };
