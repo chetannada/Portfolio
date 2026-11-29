@@ -8,7 +8,7 @@ const About = () => {
   return (
     <section
       id="about"
-      className="relative min-h-screen flex items-center justify-center px-16 max-sm:px-4 py-20"
+      className="relative min-h-screen flex items-start justify-center px-16 max-sm:px-4 pb-10"
     >
       <ParticlesBackground id="particles-about" />
 

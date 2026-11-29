@@ -3,23 +3,6 @@
 import { motion } from "framer-motion";
 import { HiSparkles } from "react-icons/hi2";
 
-const techStack = [
-  "React.js",
-  "Next.js",
-  "TypeScript",
-  "JavaScript",
-  "Node.js",
-  "Express.js",
-  "MongoDB",
-  "Redux Toolkit",
-  "Tailwind CSS",
-  "Material UI",
-  "Gemini API",
-  "Git",
-  "Jest",
-  "React Testing Library",
-];
-
 const containerVariants = {
   hidden: { opacity: 0 },
   visible: {
@@ -37,15 +20,6 @@ const itemVariants = {
     opacity: 1,
     y: 0,
     transition: { duration: 0.5, ease: "easeOut" as const },
-  },
-};
-
-const pillVariants = {
-  hidden: { opacity: 0, scale: 0.8 },
-  visible: {
-    opacity: 1,
-    scale: 1,
-    transition: { duration: 0.3, ease: "easeOut" as const },
   },
 };
 
@@ -70,7 +44,7 @@ const AboutContent = () => {
         variants={itemVariants}
         className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight"
       >
-        Full Stack Engineer
+        Frontend Developer
         <br />
         <span className="text-secondary">Powered by AI.</span>
       </motion.h2>
@@ -81,11 +55,11 @@ const AboutContent = () => {
       >
         {[
           <>
-            SDE-2 <span className="inline-block -translate-y-0.5">@</span>{" "}
+            SDE-II <span className="inline-block -translate-y-0.5">@</span>{" "}
             Careplix
           </>,
-          "MERN Stack Developer",
-          "AI Application Developer",
+
+          "Frontend Developer",
         ].map((role, i) => (
           <span key={i} className="flex items-center gap-2">
             <span className="px-3 py-1 rounded-lg bg-secondary/10 border border-secondary/20 text-secondary font-semibold">
@@ -102,26 +76,27 @@ const AboutContent = () => {
         variants={itemVariants}
         className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed"
       >
-        I&apos;m a Full Stack Engineer specializing in{" "}
+        SDE-II at Careplix — focused on building responsive, scalable, and
+        user-friendly enterprise-grade web applications. I primarily work with{" "}
         <span className="text-text font-semibold">React.js</span>,{" "}
         <span className="text-text font-semibold">Next.js</span>,{" "}
-        <span className="text-text font-semibold">TypeScript</span>, and the{" "}
-        <span className="text-text font-semibold">MERN stack</span>, with a
-        passion for crafting enterprise-grade web applications that are
-        performant, scalable, and beautifully designed.
+        <span className="text-text font-semibold">TypeScript</span>, and{" "}
+        <span className="text-text font-semibold">Redux Toolkit</span>, with a
+        strong focus on clean code, performance, and maintainability.
       </motion.p>
 
       <motion.p
         variants={itemVariants}
         className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed"
       >
-        With experience leading end-to-end development across{" "}
-        <span className="text-text font-semibold">10+ applications</span>, I
-        architect reusable design systems, build robust RESTful APIs, and
-        optimize for{" "}
-        <span className="text-text font-semibold">90+ Lighthouse scores</span>.
-        I also mentor engineering teams and contribute to open-source, with a
-        project featured on GitHub Trending.
+        Experience with <span className="text-text font-semibold">Node.js</span>
+        , <span className="text-text font-semibold">Express.js</span>,{" "}
+        <span className="text-text font-semibold">MongoDB</span>, and{" "}
+        <span className="text-text font-semibold">Redis</span> — giving me the
+        full-stack context to collaborate effectively and build end-to-end
+        features. I care deeply about{" "}
+        <span className="text-text font-semibold">90+ Lighthouse scores</span>,
+        reusable component architecture, and shipping products that users love.
       </motion.p>
 
       <motion.div
@@ -160,43 +135,10 @@ const AboutContent = () => {
         <span className="text-text font-semibold">
           Top 1% Mentor on Topmate
         </span>{" "}
-        and YouTube educator with 85k+ subscribers, passionate about helping
-        developers grow and build great software.
+        with a project featured on{" "}
+        <span className="text-text font-semibold">GitHub Trending</span>,
+        passionate about helping developers grow and build great software.
       </motion.p>
-
-      <motion.div variants={itemVariants} className="mt-2">
-        <p className="text-sm font-semibold tracking-wider uppercase text-neutral-500 dark:text-neutral-500 mb-3 flex items-center gap-2">
-          <HiSparkles className="text-secondary text-base" />
-          Core Technologies
-        </p>
-        <motion.div
-          className="flex flex-wrap gap-2"
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-        >
-          {techStack.map((tech) => {
-            const isAI = tech === "Gemini API";
-            return (
-              <motion.span
-                key={tech}
-                variants={pillVariants}
-                whileHover={{ scale: 1.05, y: -2 }}
-                className={`px-4 py-1.5 text-sm font-medium rounded-full border cursor-default transition-colors duration-300
-                  ${
-                    isAI
-                      ? "border-secondary/50 bg-secondary/10 text-secondary hover:bg-secondary/20"
-                      : "border-border bg-card text-text hover:border-secondary hover:text-secondary"
-                  }`}
-              >
-                {isAI && <HiSparkles className="inline mr-1 text-xs" />}
-                {tech}
-              </motion.span>
-            );
-          })}
-        </motion.div>
-      </motion.div>
     </motion.div>
   );
 };
