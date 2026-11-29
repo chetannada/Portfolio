@@ -25,7 +25,9 @@ const Footer = () => {
               Chetan Nada
             </a>
             <span className="text-text-muted">·</span>
-            <span>© {year} Portfolio</span>
+            <span>
+              <span className="text-xl leading-none">©</span> {year} Portfolio
+            </span>
           </p>
 
           <div className="flex items-center gap-2">
