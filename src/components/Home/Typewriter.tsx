@@ -7,11 +7,11 @@ const Typewriter = () => {
     <TypewriterComponent
       options={{
         strings: [
-          "Building scalable fullstack applications.",
-          "Engineering with Reactjs, Nextjs, Nodejs & TypeScript.",
-          "Architecting fast, secure, and maintainable web experiences.",
+          "Building responsive, scalable web applications.",
+          "Engineering with React.js, Next.js & TypeScript.",
+          "Crafting fast, accessible, and maintainable UI experiences.",
           "Exploring AI and building AI-powered products.",
-          "Creating open-source projects that developers use.",
+          "Creating open-source projects that developers love.",
           "Mentoring developers and sharing what I learn.",
         ],
         autoStart: true,
