@@ -6,50 +6,54 @@ import {
   SiReact,
   SiNextdotjs,
   SiTypescript,
-  SiNodedotjs,
-  SiMongodb,
-  SiGooglegemini,
-  SiDocker,
+  SiJavascript,
+  SiRedux,
   SiTailwindcss,
-  SiExpress,
   SiMui,
-  SiSass,
+  SiNodedotjs,
+  SiExpress,
+  SiMongodb,
+  SiRedis,
   SiJest,
   SiTestinglibrary,
+  SiGit,
+  SiGooglegemini,
 } from "react-icons/si";
 
 const HeroIllustration = () => {
   const { theme } = useTheme();
 
   const techStack = [
-    // Outer Orbit (40%)
+    // Outer Orbit (40%) — Core Frontend Stack & AI
     { Icon: SiReact, color: "#61DAFB", radius: "40%", duration: 35 },
-    { Icon: SiTypescript, color: "#3178C6", radius: "40%", duration: 35 },
-    { Icon: SiMongodb, color: "#47A248", radius: "40%", duration: 35 },
-    { Icon: SiTailwindcss, color: "#06B6D4", radius: "40%", duration: 35 },
-    { Icon: SiSass, color: "#CC6699", radius: "40%", duration: 35 },
-
-    // Middle Orbit (28%)
     {
       Icon: SiNextdotjs,
+      color: theme === "dark" ? "#ffffff" : "#000000",
+      radius: "40%",
+      duration: 35,
+    },
+    { Icon: SiTypescript, color: "#3178C6", radius: "40%", duration: 35 },
+    { Icon: SiJavascript, color: "#F7DF1E", radius: "40%", duration: 35 },
+    { Icon: SiRedux, color: "#764ABC", radius: "40%", duration: 35 },
+    { Icon: SiTailwindcss, color: "#06B6D4", radius: "40%", duration: 35 },
+    { Icon: SiMui, color: "#007FFF", radius: "40%", duration: 35 },
+    { Icon: SiGooglegemini, color: "#8E75B2", radius: "40%", duration: 35 },
+
+    // Middle Orbit (28%) — Backend & Database
+    { Icon: SiNodedotjs, color: "#339933", radius: "28%", duration: 25 },
+    {
+      Icon: SiExpress,
       color: theme === "dark" ? "#ffffff" : "#000000",
       radius: "28%",
       duration: 25,
     },
-    { Icon: SiNodedotjs, color: "#339933", radius: "28%", duration: 25 },
-    { Icon: SiDocker, color: "#2496ED", radius: "28%", duration: 25 },
-    { Icon: SiTestinglibrary, color: "#E33332", radius: "28%", duration: 25 },
+    { Icon: SiMongodb, color: "#47A248", radius: "28%", duration: 25 },
+    { Icon: SiRedis, color: "#FF4438", radius: "28%", duration: 25 },
 
-    // Inner Orbit (16%)
-    { Icon: SiGooglegemini, color: "#8E75B2", radius: "16%", duration: 15 },
-    {
-      Icon: SiExpress,
-      color: theme === "dark" ? "#ffffff" : "#000000",
-      radius: "16%",
-      duration: 15,
-    },
-    { Icon: SiMui, color: "#007FFF", radius: "16%", duration: 15 },
+    // Inner Orbit (16%) — Testing, Tools
     { Icon: SiJest, color: "#C21325", radius: "16%", duration: 15 },
+    { Icon: SiTestinglibrary, color: "#E33332", radius: "16%", duration: 15 },
+    { Icon: SiGit, color: "#F05032", radius: "16%", duration: 15 },
   ];
 
   const orbits: Record<string, typeof techStack> = {};

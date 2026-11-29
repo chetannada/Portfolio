@@ -2,7 +2,15 @@
 
 import { motion, Variants } from "framer-motion";
 import Typewriter from "./Typewriter";
-import { FaGithub, FaLinkedin, FaStar, FaTrophy, FaCode } from "react-icons/fa";
+import {
+  FaGithub,
+  FaLinkedin,
+  FaStar,
+  FaTrophy,
+  FaCode,
+  FaCodeBranch,
+  FaGlobe,
+} from "react-icons/fa";
 import { FiArrowRight, FiMail } from "react-icons/fi";
 import Link from "next/link";
 
@@ -59,7 +67,7 @@ const HeroContent = () => {
           Chetan Nada.
         </h1>
         <h2 className="text-2xl sm:text-4xl lg:text-[3rem] font-extrabold tracking-tight text-transparent bg-clip-text bg-linear-to-r from-secondary to-purple-500 leading-tight">
-          Full Stack Engineer.
+          Frontend Developer.
         </h2>
       </motion.div>
 
@@ -80,10 +88,22 @@ const HeroContent = () => {
               href: "https://github.com/chetannada/Namaste-React",
             },
             {
+              icon: <FaCodeBranch size={16} className="text-secondary" />,
+              stat: "1K+",
+              label: "Repo Forks",
+              href: "https://github.com/chetannada/Namaste-React",
+            },
+            {
               icon: <FaTrophy size={16} className="text-secondary" />,
               stat: "Top 1%",
               label: "Topmate Mentor",
               href: "https://topmate.io/chetannada",
+            },
+            {
+              icon: <FaGlobe size={16} className="text-secondary" />,
+              stat: "Top 200",
+              label: "GitHub India",
+              href: "https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/india.md",
             },
             {
               icon: <FaCode size={16} className="text-secondary" />,
@@ -128,13 +148,15 @@ const HeroContent = () => {
           className="
             group relative inline-flex items-center gap-2
             rounded-xl px-7 py-3.5 text-sm font-semibold text-white
-            bg-linear-to-r from-secondary via-orange-500 to-amber-500
-            shadow-lg shadow-secondary/30
-            transition-all duration-300
-            hover:scale-105 hover:shadow-xl hover:shadow-secondary/40
+            bg-linear-to-r from-violet-600 via-indigo-500 to-cyan-400
+            shadow-lg shadow-violet-500/30
+            transition-all duration-500
+            hover:scale-105 hover:shadow-xl hover:shadow-cyan-400/40
+            overflow-hidden
           "
         >
-          <span className="absolute inset-0 rounded-xl bg-linear-to-r from-secondary via-orange-500 to-amber-500 opacity-0 blur-lg transition-opacity duration-300 group-hover:opacity-60" />
+          <span className="absolute inset-0 rounded-xl bg-linear-to-r from-cyan-400 via-indigo-500 to-violet-600 opacity-0 -translate-x-full transition-all duration-500 group-hover:opacity-100 group-hover:translate-x-0" />
+          <span className="absolute inset-0 rounded-xl bg-linear-to-r from-cyan-400 via-indigo-500 to-violet-600 opacity-0 blur-lg transition-opacity duration-500 group-hover:opacity-50" />
           <span className="relative z-10 flex items-center gap-2">
             View Projects
             <FiArrowRight
