@@ -22,7 +22,7 @@ const Logo = () => {
       animate="visible"
       variants={logoVariant}
     >
-      Portfo<span className="text-secondary">lio.</span>
+      Chetan<span className="text-secondary">Nada.</span>
     </motion.h1>
   );
 };
