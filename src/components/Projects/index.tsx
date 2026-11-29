@@ -48,7 +48,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="relative min-h-screen flex items-start justify-center px-16 max-sm:px-4 pt-16 pb-20"
+      className="relative min-h-screen flex items-start justify-center px-16 max-sm:px-4 py-20"
     >
       <ParticlesBackground id="particles-projects" />
 

@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import ThemeToggle from "../../theme/ThemeToggle";
 import { FaGithub } from "react-icons/fa";
 import Sidebar from "./Sidebar";
-import useWindowSize from "../../hooks/useWindowSize";
 import Logo from "./Logo";
 import SectionNav from "./SectionNav";
 import useActiveSection from "../../hooks/useActiveSection";
@@ -13,14 +13,19 @@ const Header = () => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
-  const windowSize = useWindowSize();
   const activeSection = useActiveSection();
 
   useEffect(() => {
-    if (windowSize.width > 1024) {
-      setSidebarOpen(false);
-    }
-  }, [windowSize.width]);
+    const mediaQuery = window.matchMedia("(min-width: 1025px)");
+    const handleMediaChange = (e: MediaQueryListEvent) => {
+      if (e.matches) {
+        setSidebarOpen(false);
+      }
+    };
+
+    mediaQuery.addEventListener("change", handleMediaChange);
+    return () => mediaQuery.removeEventListener("change", handleMediaChange);
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -46,9 +51,9 @@ const Header = () => {
           }`}
         >
           <nav className="flex justify-between items-center h-16 max-w-7xl mx-auto px-8 sm:px-12 lg:px-20">
-            <a href="/" className="relative z-10 shrink-0">
+            <Link href="/" className="relative z-10 shrink-0">
               <Logo />
-            </a>
+            </Link>
 
             <div className="flex items-center gap-2 sm:gap-3">
               <SectionNav activeSection={activeSection} />
