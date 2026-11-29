@@ -8,15 +8,7 @@ import {
   FaUsers,
   FaRobot,
 } from "react-icons/fa";
-import { useTheme } from "@/context/ThemeContext";
-import {
-  SiReact,
-  SiNextdotjs,
-  SiTypescript,
-  SiNodedotjs,
-  SiMongodb,
-  SiGooglegemini,
-} from "react-icons/si";
+import { HiSparkles } from "react-icons/hi2";
 
 const stats = [
   { icon: <FaStar size={18} />, value: "2,000+", label: "GitHub Stars" },
@@ -29,33 +21,58 @@ const stats = [
   },
 ];
 
+const techStack = [
+  // Frontend Core
+  "React.js",
+  "Next.js",
+  "TypeScript",
+  "JavaScript",
+  "Redux Toolkit",
+  "Tailwind CSS",
+  "Material UI",
+  // Backend & DB
+  "Node.js",
+  "Express.js",
+  "MongoDB",
+  "Redis",
+  "REST APIs",
+  // Testing & Tools
+  "Jest",
+  "React Testing Library",
+  "Git",
+  // AI
+  "Gemini API",
+  "LLM Integration",
+  "Prompt Engineering",
+];
+
 const highlights = [
   {
-    emoji: "🤖",
-    title: "AI Application Developer",
+    emoji: "⚡",
+    title: "Frontend Developer — SDE-II",
     description:
-      "Building intelligent features with LLMs, Gemini API, and AI-powered developer tools",
-    isAI: true,
+      "Building responsive, scalable, enterprise-grade web apps at Careplix with React.js, Next.js & TypeScript",
+    isAI: false,
   },
   {
     emoji: "🏆",
     title: "GitHub Trending",
     description:
-      "Namaste React — 2,000+ Stars, 1,000+ Forks, featured on GitHub Trending",
+      "Namaste React — 2,000+ Stars, 1,000+ Forks, featured on GitHub Trending & Top 200 GitHub Contributor in India",
     isAI: false,
   },
   {
-    emoji: "⚡",
-    title: "Performance Expert",
+    emoji: "🤖",
+    title: "AI Application Developer",
     description:
-      "90+ Lighthouse scores with SSR, code splitting & bundle optimization",
-    isAI: false,
+      "Exploring Generative AI, LLMs, RAG & AI Agents — integrating Gemini API into practical frontend applications",
+    isAI: true,
   },
   {
     emoji: "🎯",
     title: "Top 1% Mentor",
     description:
-      "Recognized on Topmate for frontend engineering & career mentoring",
+      "Recognized on Topmate for frontend engineering & career mentoring, 600+ DSA problems solved",
     isAI: false,
   },
 ];
@@ -81,22 +98,25 @@ const cardVariants = {
   },
 };
 
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.5, ease: "easeOut" as const },
+  },
+};
+
+const pillVariants = {
+  hidden: { opacity: 0, scale: 0.8 },
+  visible: {
+    opacity: 1,
+    scale: 1,
+    transition: { duration: 0.3, ease: "easeOut" as const },
+  },
+};
+
 const AboutHighlights = () => {
-  const { theme } = useTheme();
-
-  const orbitIcons = [
-    { Icon: SiReact, color: "#61DAFB", size: 28 },
-    {
-      Icon: SiNextdotjs,
-      color: theme === "dark" ? "#ffffff" : "#000000",
-      size: 26,
-    },
-    { Icon: SiTypescript, color: "#3178C6", size: 24 },
-    { Icon: SiNodedotjs, color: "#339933", size: 26 },
-    { Icon: SiMongodb, color: "#47A248", size: 24 },
-    { Icon: SiGooglegemini, color: "#8E75B2", size: 24 },
-  ];
-
   return (
     <motion.div
       className="flex-1 flex flex-col gap-6"
@@ -105,16 +125,11 @@ const AboutHighlights = () => {
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
     >
-      <motion.div
-        variants={cardVariants}
-        className="relative w-full aspect-square max-w-[280px] mx-auto mb-4"
-      ></motion.div>
-
       <motion.div variants={cardVariants} className="flex justify-center">
         <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-linear-to-br from-purple-500/10 via-secondary/10 to-blue-500/10 border border-secondary/20">
           <FaRobot className="text-secondary text-sm" />
           <span className="text-xs font-semibold text-secondary tracking-wider uppercase">
-            Full Stack + AI
+            Frontend Dev + AI
           </span>
         </div>
       </motion.div>
@@ -178,6 +193,44 @@ const AboutHighlights = () => {
             </div>
           </motion.div>
         ))}
+      </motion.div>
+
+      <motion.div variants={itemVariants} className="mt-2">
+        <p className="text-sm font-semibold tracking-wider uppercase text-neutral-500 dark:text-neutral-500 mb-3 flex items-center gap-2">
+          <HiSparkles className="text-secondary text-base" />
+          Core Technologies
+        </p>
+        <motion.div
+          className="flex flex-wrap gap-2"
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+        >
+          {techStack.map((tech) => {
+            const isAI = [
+              "Gemini API",
+              "LLM Integration",
+              "Prompt Engineering",
+            ].includes(tech);
+            return (
+              <motion.span
+                key={tech}
+                variants={pillVariants}
+                whileHover={{ scale: 1.05, y: -2 }}
+                className={`px-4 py-1.5 text-sm font-medium rounded-full border cursor-default transition-colors duration-300
+                        ${
+                          isAI
+                            ? "border-secondary/50 bg-secondary/10 text-secondary hover:bg-secondary/20"
+                            : "border-border bg-card text-text hover:border-secondary hover:text-secondary"
+                        }`}
+              >
+                {isAI && <HiSparkles className="inline mr-1 text-xs" />}
+                {tech}
+              </motion.span>
+            );
+          })}
+        </motion.div>
       </motion.div>
     </motion.div>
   );
