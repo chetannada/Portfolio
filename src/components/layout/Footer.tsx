@@ -12,9 +12,9 @@ const Footer = () => {
 
       <div className="relative z-10 max-w-7xl mx-auto px-8 sm:px-12 lg:px-20 py-3">
         <div className="flex flex-col items-center justify-between gap-3 sm:flex-row">
-          <p className="flex flex-wrap items-center justify-center gap-1.5 text-xs text-text-muted sm:text-sm">
+          <p className="flex flex-wrap items-center justify-center gap-1.5 text-[11px] text-text-muted sm:text-xs">
             <span>Built with</span>
-            <IoMdHeart className="text-orange-500 animate-pulse" size={14} />
+            <IoMdHeart className="text-orange-500 animate-pulse" size={12} />
             <span>by</span>
             <a
               href="https://www.linkedin.com/in/chetannada"
@@ -26,7 +26,7 @@ const Footer = () => {
             </a>
             <span className="text-text-muted">·</span>
             <span>
-              <span className="text-xl leading-none">©</span> {year} Portfolio
+              <span className="text-base leading-none">©</span> {year} Portfolio
             </span>
           </p>
 
@@ -35,28 +35,28 @@ const Footer = () => {
               href="https://github.com/chetannada"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface text-text-muted transition-all duration-300 hover:border-secondary/50 hover:text-secondary hover:shadow-md hover:shadow-secondary/10"
+              className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-border bg-surface text-text-muted transition-all duration-300 hover:border-secondary/50 hover:text-secondary hover:shadow-md hover:shadow-secondary/10"
               aria-label="GitHub"
             >
-              <FaGithub size={16} />
+              <FaGithub size={14} />
             </a>
             <a
               href="https://www.linkedin.com/in/chetannada"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface text-text-muted transition-all duration-300 hover:border-secondary/50 hover:text-secondary hover:shadow-md hover:shadow-secondary/10"
+              className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-border bg-surface text-text-muted transition-all duration-300 hover:border-secondary/50 hover:text-secondary hover:shadow-md hover:shadow-secondary/10"
               aria-label="LinkedIn"
             >
-              <FaLinkedinIn size={16} />
+              <FaLinkedinIn size={14} />
             </a>
             <a
               href="https://x.com/chetannada"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface text-text-muted transition-all duration-300 hover:border-secondary/50 hover:text-secondary hover:shadow-md hover:shadow-secondary/10"
+              className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-border bg-surface text-text-muted transition-all duration-300 hover:border-secondary/50 hover:text-secondary hover:shadow-md hover:shadow-secondary/10"
               aria-label="X (Twitter)"
             >
-              <FaXTwitter size={16} />
+              <FaXTwitter size={14} />
             </a>
           </div>
         </div>

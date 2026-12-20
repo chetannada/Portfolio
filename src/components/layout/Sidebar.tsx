@@ -16,16 +16,16 @@ interface SidebarProps {
 }
 
 const sidebarItems = [
-  { icon: <IoHome size={20} />, label: "Home", href: "#home", id: "home" },
-  { icon: <FaUser size={18} />, label: "About", href: "#about", id: "about" },
+  { icon: <IoHome size={16} />, label: "Home", href: "#home", id: "home" },
+  { icon: <FaUser size={15} />, label: "About", href: "#about", id: "about" },
   {
-    icon: <FaDesktop size={19} />,
+    icon: <FaDesktop size={16} />,
     label: "Projects",
     href: "#projects",
     id: "projects",
   },
   {
-    icon: <FaAddressCard size={20} />,
+    icon: <FaAddressCard size={16} />,
     label: "Contact",
     href: "#contact",
     id: "contact",
@@ -69,7 +69,7 @@ const Sidebar = ({ sidebarOpen, onClose, activeSection }: SidebarProps) => {
           className="w-10 h-10 rounded-xl flex items-center justify-center border border-black/10 dark:border-white/10 bg-black/3 dark:bg-white/4 hover:bg-secondary/10 hover:border-secondary/30 hover:text-secondary hover:scale-105 transition-all duration-300 cursor-pointer"
           aria-label="Close sidebar"
         >
-          <IoMdClose size={22} />
+          <IoMdClose size={18} />
         </button>
       </div>
 
@@ -93,12 +93,12 @@ const Sidebar = ({ sidebarOpen, onClose, activeSection }: SidebarProps) => {
           <div className="flex items-center rounded-xl border border-border/30 bg-card/50 overflow-hidden">
             <button
               onClick={toggleTheme}
-              className="flex-1 flex items-center justify-center gap-2 py-3 text-sm font-medium hover:bg-hover transition-all duration-300 cursor-pointer border-r border-border/30"
+              className="flex-1 flex items-center justify-center gap-2 py-2.5 text-xs font-medium hover:bg-hover transition-all duration-300 cursor-pointer border-r border-border/30"
             >
               {theme === "light" ? (
-                <MdDarkMode size={18} />
+                <MdDarkMode size={15} />
               ) : (
-                <BsSunFill size={16} />
+                <BsSunFill size={14} />
               )}
               <span>{theme === "light" ? "Dark" : "Light"}</span>
             </button>
@@ -106,9 +106,9 @@ const Sidebar = ({ sidebarOpen, onClose, activeSection }: SidebarProps) => {
               href="https://github.com/chetannada/Portfolio"
               target="_blank"
               rel="noopener noreferrer"
-              className="github-spin flex-1 flex items-center justify-center gap-2 py-3 text-sm font-medium hover:bg-hover transition-all duration-300"
+              className="github-spin flex-1 flex items-center justify-center gap-2 py-2.5 text-xs font-medium hover:bg-hover transition-all duration-300"
             >
-              <FaGithub size={18} />
+              <FaGithub size={15} />
               <span>GitHub</span>
             </a>
           </div>

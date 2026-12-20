@@ -5,17 +5,17 @@ import { FaHome, FaUser, FaDesktop, FaAddressCard } from "react-icons/fa";
 
 
 const navItems = [
-  { label: "Home", icon: <FaHome size={18} />, target: "#home", id: "home" },
-  { label: "About", icon: <FaUser size={16} />, target: "#about", id: "about" },
+  { label: "Home", icon: <FaHome size={15} />, target: "#home", id: "home" },
+  { label: "About", icon: <FaUser size={14} />, target: "#about", id: "about" },
   {
     label: "Projects",
-    icon: <FaDesktop size={17} />,
+    icon: <FaDesktop size={15} />,
     target: "#projects",
     id: "projects",
   },
   {
     label: "Contact",
-    icon: <FaAddressCard size={18} />,
+    icon: <FaAddressCard size={15} />,
     target: "#contact",
     id: "contact",
   },
@@ -34,7 +34,7 @@ const SectionNav = ({ activeSection }: SectionNavProps) => {
           href={target}
           whileHover={{ y: -1 }}
           whileTap={{ scale: 0.97 }}
-          className={`nav-pill flex items-center gap-2 px-3 py-2 text-base font-medium text-text rounded-full ${
+          className={`nav-pill flex items-center gap-2 px-3 py-2 text-sm font-medium text-text rounded-full ${
             activeSection === id ? "active" : ""
           }`}
         >

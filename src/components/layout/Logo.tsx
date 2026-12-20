@@ -17,7 +17,7 @@ const logoVariant: Variants = {
 const Logo = () => {
   return (
     <motion.h1
-      className={`text-3xl max-2xs:text-2xl max-3xs:text-xl tracking-widest ${pacifico.className}`}
+      className={`text-2xl max-2xs:text-xl max-3xs:text-lg tracking-widest ${pacifico.className}`}
       initial="hidden"
       animate="visible"
       variants={logoVariant}
