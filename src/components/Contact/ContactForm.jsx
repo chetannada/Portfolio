@@ -91,7 +91,7 @@ const ContactForm = () => {
           </div>
           <a
             href="mailto:call2chetannada@gmail.com"
-            className="text-xs font-medium text-neutral-500 dark:text-neutral-400 hover:text-secondary transition-colors duration-300 truncate"
+            className="text-[11px] font-medium text-neutral-500 dark:text-neutral-400 hover:text-secondary transition-colors duration-300 truncate"
           >
             call2chetannada@gmail.com
           </a>
@@ -105,7 +105,7 @@ const ContactForm = () => {
           <div className="flex flex-col gap-2">
             <label
               htmlFor="contact-email"
-              className="text-xs sm:text-sm font-semibold text-text flex items-center gap-2"
+              className="text-[11px] sm:text-xs font-semibold text-text flex items-center gap-2"
             >
               <FiMail className="text-secondary" size={15} />
               Your email
@@ -118,14 +118,14 @@ const ContactForm = () => {
               value={formData.email}
               onChange={handleChange}
               placeholder="name@example.com"
-              className="w-full rounded-xl border border-border/70 bg-body/80 px-4 py-3 text-sm text-text placeholder:text-neutral-400 dark:placeholder:text-neutral-500 outline-none transition-all duration-300 focus:border-secondary focus:ring-2 focus:ring-secondary/20"
+              className="w-full rounded-xl border border-border/70 bg-body/80 px-4 py-3 text-xs text-text placeholder:text-neutral-400 dark:placeholder:text-neutral-500 outline-none transition-all duration-300 focus:border-secondary focus:ring-2 focus:ring-secondary/20"
             />
           </div>
 
           <div className="flex flex-col gap-2">
             <label
               htmlFor="contact-subject"
-              className="text-xs sm:text-sm font-semibold text-text flex items-center gap-2"
+              className="text-[11px] sm:text-xs font-semibold text-text flex items-center gap-2"
             >
               <FiEdit3 className="text-secondary" size={15} />
               Subject
@@ -138,7 +138,7 @@ const ContactForm = () => {
               value={formData.subject}
               onChange={handleChange}
               placeholder="Job opportunity / Just saying hi!"
-              className="w-full rounded-xl border border-border/70 bg-body/80 px-4 py-3 text-sm text-text placeholder:text-neutral-400 dark:placeholder:text-neutral-500 outline-none transition-all duration-300 focus:border-secondary focus:ring-2 focus:ring-secondary/20"
+              className="w-full rounded-xl border border-border/70 bg-body/80 px-4 py-3 text-xs text-text placeholder:text-neutral-400 dark:placeholder:text-neutral-500 outline-none transition-all duration-300 focus:border-secondary focus:ring-2 focus:ring-secondary/20"
             />
           </div>
 
@@ -146,7 +146,7 @@ const ContactForm = () => {
             <div className="flex items-center justify-between">
               <label
                 htmlFor="contact-message"
-                className="text-xs sm:text-sm font-semibold text-text flex items-center gap-2"
+                className="text-[11px] sm:text-xs font-semibold text-text flex items-center gap-2"
               >
                 <FiMessageSquare className="text-secondary" size={15} />
                 Message
@@ -163,12 +163,12 @@ const ContactForm = () => {
               value={formData.message}
               onChange={handleChange}
               placeholder="Write your message here..."
-              className="w-full resize-none rounded-xl border border-border/70 bg-body/80 px-4 py-3 text-sm text-text placeholder:text-neutral-400 dark:placeholder:text-neutral-500 outline-none transition-all duration-300 focus:border-secondary focus:ring-2 focus:ring-secondary/20"
+              className="w-full resize-none rounded-xl border border-border/70 bg-body/80 px-4 py-3 text-xs text-text placeholder:text-neutral-400 dark:placeholder:text-neutral-500 outline-none transition-all duration-300 focus:border-secondary focus:ring-2 focus:ring-secondary/20"
             />
           </div>
 
           {isSubmitted && (
-            <div className="flex items-center gap-2.5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-xs sm:text-sm font-medium text-emerald-600 dark:text-emerald-400">
+            <div className="flex items-center gap-2.5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-[11px] sm:text-xs font-medium text-emerald-600 dark:text-emerald-400">
               <FiCheckCircle className="shrink-0" size={17} />
               <span>
                 Thanks for reaching out! Your message has been received.
@@ -179,7 +179,7 @@ const ContactForm = () => {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="group/btn relative mt-1 inline-flex w-full items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-sm font-semibold text-white bg-linear-to-r from-violet-600 via-indigo-500 to-cyan-400 shadow-lg shadow-violet-500/30 transition-all duration-500 hover:scale-[1.02] hover:shadow-xl hover:shadow-cyan-400/35 disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:scale-100 overflow-hidden cursor-pointer"
+            className="group/btn relative mt-1 inline-flex w-full items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-xs font-semibold text-white bg-linear-to-r from-violet-600 via-indigo-500 to-cyan-400 shadow-lg shadow-violet-500/30 transition-all duration-500 hover:scale-[1.02] hover:shadow-xl hover:shadow-cyan-400/35 disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:scale-100 overflow-hidden cursor-pointer"
           >
             <span className="absolute inset-0 rounded-xl bg-linear-to-r from-cyan-400 via-indigo-500 to-violet-600 opacity-0 -translate-x-full transition-all duration-500 group-hover/btn:opacity-100 group-hover/btn:translate-x-0" />
             <span className="absolute inset-0 rounded-xl bg-linear-to-r from-cyan-400 via-indigo-500 to-violet-600 opacity-0 blur-lg transition-opacity duration-500 group-hover/btn:opacity-50" />

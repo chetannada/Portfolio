@@ -63,9 +63,9 @@ const Header = () => {
                   href="https://github.com/chetannada/Portfolio"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="github-spin flex items-center gap-2 px-3 sm:px-4 py-2 text-sm font-medium text-text hover:text-secondary hover:bg-secondary/10 transition-all duration-300 border-r border-border/40"
+                  className="github-spin flex items-center gap-2 px-3 sm:px-4 py-2 text-xs font-medium text-text hover:text-secondary hover:bg-secondary/10 transition-all duration-300 border-r border-border/40"
                 >
-                  <FaGithub size={18} />
+                  <FaGithub size={15} />
                   <span className="hidden sm:inline">GitHub</span>
                 </a>
                 <ThemeToggle />

@@ -61,21 +61,21 @@ const ContactInfo = () => {
     >
       <motion.div variants={itemVariants} className="flex items-center gap-3">
         <span className="h-px w-8 bg-secondary" />
-        <span className="text-secondary font-semibold tracking-widest uppercase text-sm flex items-center gap-1.5">
-          <HiSparkles className="text-base" />
+        <span className="text-secondary font-semibold tracking-widest uppercase text-xs flex items-center gap-1.5">
+          <HiSparkles className="text-sm" />
           Contact Me
         </span>
       </motion.div>
 
       <motion.div variants={itemVariants} className="flex flex-col gap-3">
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-text">
+        <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-text">
           Let&apos;s{" "}
           <span className="text-transparent bg-clip-text bg-linear-to-r from-secondary to-purple-500">
             Connect.
           </span>
         </h2>
 
-        <p className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-xl">
+        <p className="text-sm sm:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-xl">
           I&apos;m currently looking for new full-time job opportunities in
           frontend and full-stack development. If you have an exciting role,
           want to discuss an opening, or just want to say hi, my inbox is always
@@ -85,7 +85,7 @@ const ContactInfo = () => {
 
       <motion.div variants={itemVariants}>
         <div className="border-beam inline-block">
-          <div className="border-beam-inner inline-flex items-center gap-2.5 px-4 py-2 text-secondary text-xs sm:text-sm font-semibold tracking-wide">
+          <div className="border-beam-inner inline-flex items-center gap-2.5 px-4 py-2 text-secondary text-[11px] sm:text-xs font-semibold tracking-wide">
             <span className="relative flex h-2.5 w-2.5">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75" />
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary" />
@@ -104,10 +104,10 @@ const ContactInfo = () => {
             <FiClock size={18} />
           </div>
           <div className="flex flex-col leading-tight">
-            <span className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
+            <span className="text-[11px] font-medium text-neutral-500 dark:text-neutral-400">
               Response Time
             </span>
-            <span className="text-sm font-bold text-text">Within 24 Hours</span>
+            <span className="text-xs font-bold text-text">Within 24 Hours</span>
           </div>
         </div>
 
@@ -116,16 +116,16 @@ const ContactInfo = () => {
             <FiMapPin size={18} />
           </div>
           <div className="flex flex-col leading-tight">
-            <span className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
+            <span className="text-[11px] font-medium text-neutral-500 dark:text-neutral-400">
               Based In
             </span>
-            <span className="text-sm font-bold text-text">India (IST)</span>
+            <span className="text-xs font-bold text-text">India (IST)</span>
           </div>
         </div>
       </motion.div>
 
       <motion.div variants={itemVariants} className="flex flex-col gap-3 pt-1">
-        <span className="text-xs font-semibold uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
+        <span className="text-[11px] font-semibold uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
           Find me on
         </span>
         <div className="flex items-center gap-3">

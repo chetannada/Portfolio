@@ -34,15 +34,15 @@ const AboutContent = () => {
     >
       <motion.div variants={itemVariants} className="flex items-center gap-3">
         <span className="h-px w-8 bg-secondary" />
-        <span className="text-secondary font-semibold tracking-widest uppercase text-sm flex items-center gap-1.5">
-          <HiSparkles className="text-base" />
+        <span className="text-secondary font-semibold tracking-widest uppercase text-xs flex items-center gap-1.5">
+          <HiSparkles className="text-sm" />
           About Me
         </span>
       </motion.div>
 
       <motion.h2
         variants={itemVariants}
-        className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight"
+        className="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight"
       >
         Frontend Developer
         <br />
@@ -51,7 +51,7 @@ const AboutContent = () => {
 
       <motion.div
         variants={itemVariants}
-        className="flex flex-wrap items-center gap-2 text-sm"
+        className="flex flex-wrap items-center gap-2 text-xs"
       >
         {[
           <>
@@ -74,7 +74,7 @@ const AboutContent = () => {
 
       <motion.p
         variants={itemVariants}
-        className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed"
+        className="text-sm sm:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed"
       >
         SDE-II at Careplix — focused on building responsive, scalable, and
         user-friendly enterprise-grade web applications. I primarily work with{" "}
@@ -87,7 +87,7 @@ const AboutContent = () => {
 
       <motion.p
         variants={itemVariants}
-        className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed"
+        className="text-sm sm:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed"
       >
         Experience with <span className="text-text font-semibold">Node.js</span>
         , <span className="text-text font-semibold">Express.js</span>,{" "}
@@ -104,7 +104,7 @@ const AboutContent = () => {
         className="relative pl-4 border-l-2 border-secondary/50"
       >
         <div className="absolute -left-1.5 top-0 w-3 h-3 rounded-full bg-secondary/80 animate-pulse" />
-        <p className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed">
+        <p className="text-sm sm:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed">
           Recently, I&apos;ve expanded into{" "}
           <span className="text-text font-semibold">
             AI application development
@@ -129,7 +129,7 @@ const AboutContent = () => {
 
       <motion.p
         variants={itemVariants}
-        className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed"
+        className="text-sm sm:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed"
       >
         Beyond code, I&apos;m a{" "}
         <span className="text-text font-semibold">

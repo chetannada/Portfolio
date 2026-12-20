@@ -68,8 +68,8 @@ const Projects = () => {
             className="flex items-center gap-3"
           >
             <span className="h-px w-8 bg-secondary" />
-            <span className="text-secondary font-semibold tracking-widest uppercase text-sm flex items-center gap-1.5">
-              <HiSparkles className="text-base" />
+            <span className="text-secondary font-semibold tracking-widest uppercase text-xs flex items-center gap-1.5">
+              <HiSparkles className="text-sm" />
               Projects
             </span>
           </motion.div>
@@ -78,14 +78,14 @@ const Projects = () => {
             <div className="flex flex-col gap-3 max-w-2xl">
               <motion.h2
                 variants={itemVariants}
-                className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight"
+                className="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight"
               >
                 Featured <span className="text-secondary">Projects.</span>
               </motion.h2>
 
               <motion.p
                 variants={itemVariants}
-                className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed"
+                className="text-sm sm:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed"
               >
                 A curated collection of{" "}
                 <span className="text-text font-semibold">
@@ -106,7 +106,7 @@ const Projects = () => {
                     key={category}
                     type="button"
                     onClick={() => setActiveCategory(category)}
-                    className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all duration-300 cursor-pointer
+                    className={`px-4 py-2 rounded-full text-[11px] sm:text-xs font-semibold border transition-all duration-300 cursor-pointer
                       ${
                         isActive
                           ? "bg-secondary text-white border-secondary shadow-md shadow-secondary/25"
@@ -146,12 +146,12 @@ const Projects = () => {
             target="_blank"
             rel="noreferrer"
             className="group inline-flex items-center gap-2.5 rounded-xl border border-secondary/30 bg-card/60 px-7 py-3.5
-                       text-sm font-semibold text-text backdrop-blur-sm transition-all duration-300
+                       text-xs font-semibold text-text backdrop-blur-sm transition-all duration-300
                        hover:border-secondary/60 hover:bg-card/80 hover:shadow-lg hover:shadow-secondary/15 hover:scale-105"
           >
-            <FaGithub className="text-lg text-secondary" />
+            <FaGithub className="text-base text-secondary" />
             <span>Explore More on GitHub</span>
-            <FiArrowUpRight className="text-base text-secondary transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <FiArrowUpRight className="text-sm text-secondary transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
         </motion.div>
       </div>

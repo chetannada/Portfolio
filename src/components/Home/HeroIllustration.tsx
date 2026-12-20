@@ -79,7 +79,7 @@ const HeroIllustration = () => {
 
   return (
     <motion.div
-      className="flex-1 flex justify-center items-center relative w-full aspect-square max-w-[550px] mt-10 lg:mt-0"
+      className="flex-1 flex justify-center items-center relative w-full aspect-square max-w-[460px] mt-10 lg:mt-0"
       initial={{ opacity: 0, scale: 0.8 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
@@ -132,7 +132,7 @@ const HeroIllustration = () => {
 
         <div className="absolute inset-0 flex items-center justify-center z-20">
           <motion.div
-            className="relative w-16 h-16 sm:w-20 sm:h-20 flex items-center justify-center"
+            className="relative w-12 h-12 sm:w-16 sm:h-16 flex items-center justify-center"
             animate={{ scale: [1, 1.08, 1] }}
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
           >
@@ -148,7 +148,7 @@ const HeroIllustration = () => {
               transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
             />
 
-            <span className="relative z-10 text-2xl sm:text-3xl font-bold text-transparent bg-clip-text bg-linear-to-br from-secondary to-purple-400 font-pacifico drop-shadow-sm">
+            <span className="relative z-10 text-lg sm:text-2xl font-bold text-transparent bg-clip-text bg-linear-to-br from-secondary to-purple-400 font-pacifico drop-shadow-sm">
               CN
             </span>
           </motion.div>
@@ -189,7 +189,7 @@ const HeroIllustration = () => {
                 }}
               >
                 <motion.div
-                  className="absolute w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 rounded-lg sm:rounded-xl bg-slate-900/40 border border-cyan-500/30 flex items-center justify-center shadow-[0_0_15px_rgba(6,182,212,0.2)] backdrop-blur-md"
+                  className="absolute w-7 h-7 sm:w-8 sm:h-8 md:w-10 md:h-10 rounded-lg sm:rounded-xl bg-slate-900/40 border border-cyan-500/30 flex items-center justify-center shadow-[0_0_15px_rgba(6,182,212,0.2)] backdrop-blur-md"
                   style={{
                     top: `calc(50% - ${radius})`,
                     left: "50%",
@@ -205,7 +205,7 @@ const HeroIllustration = () => {
                   }}
                 >
                   <tech.Icon
-                    className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6"
+                    className="w-3.5 h-3.5 sm:w-4 sm:h-4 md:w-5 md:h-5"
                     color={tech.color}
                   />
                 </motion.div>
