@@ -127,8 +127,8 @@ const AboutHighlights = () => {
     >
       <motion.div variants={cardVariants} className="flex justify-center">
         <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-linear-to-br from-purple-500/10 via-secondary/10 to-blue-500/10 border border-secondary/20">
-          <FaRobot className="text-secondary text-sm" />
-          <span className="text-xs font-semibold text-secondary tracking-wider uppercase">
+          <FaRobot className="text-secondary text-xs" />
+          <span className="text-[11px] font-semibold text-secondary tracking-wider uppercase">
             Frontend Dev + AI
           </span>
         </div>
@@ -150,10 +150,10 @@ const AboutHighlights = () => {
 
             <div className="relative z-10 flex flex-col gap-1">
               <span className="text-secondary">{icon}</span>
-              <span className="text-xl sm:text-2xl font-bold text-text">
+              <span className="text-lg sm:text-xl font-bold text-text">
                 {value}
               </span>
-              <span className="text-xs text-neutral-500 dark:text-neutral-400 font-medium">
+              <span className="text-[11px] text-neutral-500 dark:text-neutral-400 font-medium">
                 {label}
               </span>
             </div>
@@ -175,19 +175,19 @@ const AboutHighlights = () => {
                            : "border-border bg-card/30 hover:border-secondary/40"
                        }`}
           >
-            <span className="text-xl mt-0.5 group-hover:scale-110 transition-transform duration-300">
+            <span className="text-lg mt-0.5 group-hover:scale-110 transition-transform duration-300">
               {emoji}
             </span>
             <div className="flex flex-col">
-              <span className="text-sm font-bold text-text flex items-center gap-1.5">
+              <span className="text-xs font-bold text-text flex items-center gap-1.5">
                 {title}
                 {isAI && (
-                  <span className="px-1.5 py-0.5 text-[10px] font-bold rounded bg-secondary/15 text-secondary uppercase tracking-wider">
+                  <span className="px-1.5 py-0.5 text-[9px] font-bold rounded bg-secondary/15 text-secondary uppercase tracking-wider">
                     New
                   </span>
                 )}
               </span>
-              <span className="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed mt-0.5">
+              <span className="text-[11px] text-neutral-500 dark:text-neutral-400 leading-relaxed mt-0.5">
                 {description}
               </span>
             </div>
@@ -196,8 +196,8 @@ const AboutHighlights = () => {
       </motion.div>
 
       <motion.div variants={itemVariants} className="mt-2">
-        <p className="text-sm font-semibold tracking-wider uppercase text-neutral-500 dark:text-neutral-500 mb-3 flex items-center gap-2">
-          <HiSparkles className="text-secondary text-base" />
+        <p className="text-xs font-semibold tracking-wider uppercase text-neutral-500 dark:text-neutral-500 mb-3 flex items-center gap-2">
+          <HiSparkles className="text-secondary text-sm" />
           Core Technologies
         </p>
         <motion.div
@@ -218,7 +218,7 @@ const AboutHighlights = () => {
                 key={tech}
                 variants={pillVariants}
                 whileHover={{ scale: 1.05, y: -2 }}
-                className={`px-4 py-1.5 text-sm font-medium rounded-full border cursor-default transition-colors duration-300
+                className={`px-3.5 py-1.5 text-xs font-medium rounded-full border cursor-default transition-colors duration-300
                         ${
                           isAI
                             ? "border-secondary/50 bg-secondary/10 text-secondary hover:bg-secondary/20"

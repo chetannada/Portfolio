@@ -44,7 +44,7 @@ const HeroContent = () => {
     >
       <motion.div variants={itemVariants}>
         <div className="border-beam inline-block">
-          <div className="border-beam-inner inline-flex items-center gap-2.5 px-3 sm:px-4 py-1.5 sm:py-2 text-secondary text-xs sm:text-sm font-semibold tracking-wide">
+          <div className="border-beam-inner inline-flex items-center gap-2.5 px-3 sm:px-4 py-1.5 sm:py-2 text-secondary text-[11px] sm:text-xs font-semibold tracking-wide">
             <span className="relative flex h-2 sm:h-2.5 w-2 sm:w-2.5">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 sm:h-2.5 w-2 sm:w-2.5 bg-secondary"></span>
@@ -58,22 +58,22 @@ const HeroContent = () => {
         variants={itemVariants}
         className="mt-2 flex flex-col gap-1 sm:gap-2"
       >
-        <h2 className="text-base sm:text-lg lg:text-xl font-bold text-neutral-400">
+        <h2 className="text-sm sm:text-base lg:text-lg font-bold text-neutral-400">
           Hi There!{" "}
           <span className="inline-block origin-[70%_70%] animate-wave">👋</span>{" "}
           I&apos;m
         </h2>
-        <h1 className="text-3xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-text leading-tight sm:leading-none">
+        <h1 className="text-2xl sm:text-4xl lg:text-[3rem] font-extrabold tracking-tight text-text leading-tight sm:leading-none">
           Chetan Nada.
         </h1>
-        <h2 className="text-2xl sm:text-4xl lg:text-[3rem] font-extrabold tracking-tight text-transparent bg-clip-text bg-linear-to-r from-secondary to-purple-500 leading-tight">
+        <h2 className="text-xl sm:text-3xl lg:text-[2.5rem] font-extrabold tracking-tight text-transparent bg-clip-text bg-linear-to-r from-secondary to-purple-500 leading-tight">
           Frontend Developer.
         </h2>
       </motion.div>
 
       <motion.div
         variants={itemVariants}
-        className="min-h-12 sm:min-h-16 mt-2 text-lg sm:text-xl lg:text-2xl font-medium text-neutral-500 dark:text-neutral-400"
+        className="min-h-12 sm:min-h-16 mt-2 text-base sm:text-lg lg:text-xl font-medium text-neutral-500 dark:text-neutral-400"
       >
         <Typewriter />
       </motion.div>
@@ -118,7 +118,7 @@ const HeroContent = () => {
               target="_blank"
               rel="noreferrer"
               className="
-                inline-flex items-center gap-2.5 px-4 py-2
+                inline-flex items-center gap-2.5 px-4 py-3
                 rounded-xl border border-border/40
                 bg-card/40 backdrop-blur-sm
                 transition-all duration-300
@@ -129,8 +129,8 @@ const HeroContent = () => {
             >
               {item.icon}
               <span className="flex flex-col leading-tight">
-                <span className="text-sm font-bold text-text">{item.stat}</span>
-                <span className="text-[0.65rem] font-medium text-neutral-400 dark:text-neutral-500">
+                <span className="text-xs font-bold text-text">{item.stat}</span>
+                <span className="text-[0.6rem] font-medium text-neutral-400 dark:text-neutral-500">
                   {item.label}
                 </span>
               </span>
@@ -147,7 +147,7 @@ const HeroContent = () => {
           href="#projects"
           className="
             group relative inline-flex items-center gap-2
-            rounded-xl px-7 py-3.5 text-sm font-semibold text-white
+            rounded-xl px-7 py-3.5 text-xs font-semibold text-white
             bg-linear-to-r from-violet-600 via-indigo-500 to-cyan-400
             shadow-lg shadow-violet-500/30
             transition-all duration-500
@@ -171,7 +171,7 @@ const HeroContent = () => {
           className="
             group relative inline-flex items-center gap-2
             rounded-xl border border-secondary/30 px-7 py-3.5
-            text-sm font-semibold text-text
+            text-xs font-semibold text-text
             bg-card/60 backdrop-blur-sm
             transition-all duration-300
             hover:border-secondary/60 hover:bg-card/80

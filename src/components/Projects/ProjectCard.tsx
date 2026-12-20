@@ -51,10 +51,10 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
               <FaCode size={24} />
             </div>
             <div className="flex flex-col gap-1">
-              <span className="text-xs font-semibold uppercase tracking-widest text-secondary">
+              <span className="text-[11px] font-semibold uppercase tracking-widest text-secondary">
                 {project.category}
               </span>
-              <span className="text-xs text-neutral-500 dark:text-neutral-400">
+              <span className="text-[11px] text-neutral-500 dark:text-neutral-400">
                 App Preview Coming Soon
               </span>
             </div>
@@ -66,12 +66,12 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
         <div className="absolute top-3 left-3 right-3 z-10 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             {project.featured && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-white shadow-md shadow-secondary/30">
-                <HiSparkles className="text-xs" />
+              <span className="inline-flex items-center gap-1 rounded-full bg-secondary px-3 py-1 text-[11px] font-semibold text-white shadow-md shadow-secondary/30">
+                <HiSparkles className="text-[11px]" />
                 Featured
               </span>
             )}
-            <span className="rounded-full border border-white/15 bg-black/55 px-3 py-1 text-xs font-medium text-white backdrop-blur-md">
+            <span className="rounded-full border border-white/15 bg-black/55 px-3 py-1 text-[11px] font-medium text-white backdrop-blur-md">
               {project.category}
             </span>
           </div>
@@ -79,17 +79,17 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
       </div>
 
       <div className="relative z-10 flex flex-1 flex-col gap-4 p-6">
-        <h3 className="text-xl font-bold leading-snug text-text transition-colors duration-300 group-hover:text-secondary">
+        <h3 className="text-lg font-bold leading-snug text-text transition-colors duration-300 group-hover:text-secondary">
           {project.title}
         </h3>
 
-        <p className="text-sm sm:text-base leading-relaxed text-neutral-600 dark:text-neutral-400">
+        <p className="text-xs sm:text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
           {project.description}
         </p>
 
         {project.tagline && (
           <div className="relative border-l-2 border-secondary/50 pl-3.5 py-0.5">
-            <p className="text-xs sm:text-sm leading-relaxed text-neutral-600 dark:text-neutral-300 font-medium">
+            <p className="text-[11px] sm:text-xs leading-relaxed text-neutral-600 dark:text-neutral-300 font-medium">
               {project.tagline}
             </p>
           </div>
@@ -99,7 +99,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="rounded-full border border-border bg-card/80 px-3 py-1 text-xs font-medium text-text
+              className="rounded-full border border-border bg-card/80 px-3 py-1 text-[11px] font-medium text-text
                          transition-colors duration-300 group-hover:border-secondary/40"
             >
               {tag}
@@ -113,14 +113,14 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             target="_blank"
             rel="noreferrer"
             className="group/live relative overflow-hidden inline-flex flex-1 min-w-[140px] items-center justify-center gap-2 rounded-xl
-                       bg-linear-to-r from-secondary via-amber-500 to-orange-500 px-4 py-2.5 text-sm font-semibold text-white
+                       bg-linear-to-r from-secondary via-amber-500 to-orange-500 px-4 py-2.5 text-xs font-semibold text-white
                        shadow-md shadow-secondary/25 transition-all duration-300
                        hover:scale-[1.02] hover:shadow-lg hover:shadow-secondary/40"
           >
             <span className="pointer-events-none absolute inset-0 bg-linear-to-r from-purple-600 via-secondary to-amber-400 -translate-x-full transition-transform duration-500 ease-out group-hover/live:translate-x-0" />
             <span className="relative z-10 flex items-center gap-2">
               <span>Live Demo</span>
-              <FiArrowUpRight className="text-base transition-transform duration-300 group-hover/live:translate-x-0.5 group-hover/live:-translate-y-0.5" />
+              <FiArrowUpRight className="text-sm transition-transform duration-300 group-hover/live:translate-x-0.5 group-hover/live:-translate-y-0.5" />
             </span>
           </a>
 
@@ -129,13 +129,13 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             target="_blank"
             rel="noreferrer"
             className="group/github relative overflow-hidden inline-flex flex-1 min-w-[140px] items-center justify-center gap-2 rounded-xl
-                       border border-border bg-card/70 px-4 py-2.5 text-sm font-semibold text-text backdrop-blur-sm
+                       border border-border bg-card/70 px-4 py-2.5 text-xs font-semibold text-text backdrop-blur-sm
                        transition-all duration-300
                        hover:scale-[1.02] hover:border-secondary/70 hover:text-white hover:shadow-lg hover:shadow-secondary/25"
           >
             <span className="pointer-events-none absolute inset-0 bg-linear-to-r from-secondary via-amber-500 to-purple-600 -translate-x-full transition-transform duration-500 ease-out group-hover/github:translate-x-0" />
             <span className="relative z-10 flex items-center gap-2">
-              <FaGithub className="text-base transition-transform duration-300 group-hover/github:scale-110" />
+              <FaGithub className="text-sm transition-transform duration-300 group-hover/github:scale-110" />
               <span>GitHub Repo</span>
             </span>
           </a>
