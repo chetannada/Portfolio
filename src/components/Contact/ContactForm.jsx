@@ -58,11 +58,26 @@ const ContactForm = () => {
     setIsSubmitting(true);
 
     try {
-      await new Promise((resolve) => setTimeout(resolve, 1000));
+      const payload = new FormData();
+      payload.append("access_key", "fb13549e-e6c0-44e8-9712-5bda7ef15299");
+      payload.append("email", email);
+      payload.append("subject", subject);
+      payload.append("message", message);
 
-      toast.success("Message sent successfully! I'll get back to you soon.");
-      setIsSubmitted(true);
-      setFormData({ email: "", subject: "", message: "" });
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: payload,
+      });
+
+      const data = await response.json();
+
+      if (response.ok && data.success) {
+        toast.success("Message sent successfully! I'll get back to you soon.");
+        setIsSubmitted(true);
+        setFormData({ email: "", subject: "", message: "" });
+      } else {
+        toast.error(data.message || "Something went wrong. Please try again.");
+      }
     } catch {
       toast.error("Something went wrong. Please try again.");
     } finally {
